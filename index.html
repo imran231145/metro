@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Metro 2033 — Вселенная Метро</title>
+
+    <link rel="stylesheet" href="css/core.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/adaptive.css">
+</head>
+<body>
+
+<!-- ===== БЛОК С ВИДЕО ===== -->
+<section class="section">
+    <div class="container">
+
+        <div class="block">
+            <video autoplay muted loop class="block-bg">
+                <source src="./video/VID_20260313_004534.mp4" type="video/mp4">
+            </video>
+
+            <div class="block-content">
+                <h2>Metro 2033</h2>
+                <p>
+                    После ядерной войны люди живут в метро и пытаются выжить
+                    в новом опасном мире.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== МЕНЮ ===== -->
+<header>
+    <div class="container nav">
+        <img src="./img/879cc51d-e49b-44ca-9c35-be123e8c91c6.png" class="logo">
+
+        <div class="menu">
+            <a href="index.html">Главная</a>
+            <a href="games.html">Игры</a>
+            <a href="books.html">Книги</a>
+            <a href="characters.html">Персонажи</a>
+            <a href="monsters.html">Монстры</a>
+            <a href="weapons.html">Оружие</a>
+        </div>
+    </div>
+</header>
+
+<!-- ===== КАРТОЧКИ ===== -->
+<section class="section">
+    <div class="container">
+        <h2>Мир Metro</h2>
+
+        <div class="cards">
+            <div class="card">
+                <div class="img-box">
+                    <img src="./img/31773517d81726bf5a73b698c2e396f5.jpg">
+                </div>
+                <h3>Метро</h3>
+                <p>Основное место жизни людей после войны.</p>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="./img/5c7f61d5d070ffbd5aa42f70248bfc8a.jpg">
+                </div>
+                <h3>Поверхность</h3>
+                <p>Радиация, мутанты и разрушенные города.</p>
+            </div>
+
+            <div class="card">
+                <div class="img-box">
+                    <img src="./gif/giphy.gif">
+                </div>
+                <h3>Мутанты</h3>
+                <p>Новая форма жизни после войны.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TAB SLIDER ===== -->
+<section class="section">
+    <div class="container">
+
+        <h2>Вселенная Metro</h2>
+
+        <div class="tabs">
+            <button class="tab-btn active" onclick="openTab(event, 'metro2033')">Metro 2033</button>
+            <button class="tab-btn" onclick="openTab(event, 'lastlight')">Last Light</button>
+            <button class="tab-btn" onclick="openTab(event, 'exodus')">Exodus</button>
+            <button class="tab-btn" onclick="openTab(event, 'books')">Книги</button>
+            <button class="tab-btn" onclick="openTab(event, 'monsters')">Монстры</button>
+            <button class="tab-btn" onclick="openTab(event, 'weapons')">Оружие</button>
+        </div>
+
+        <!-- Metro 2033 -->
+        <div class="tab-content active" id="metro2033">
+            <div class="block">
+                <video autoplay muted loop class="block-bg">
+                    <source src="./video/metro2033.mp4" type="video/mp4">
+                </video>
+                <div class="block-content">
+                    <h3>Metro 2033</h3>
+                    <p>История Артёма и путешествие через всё метро.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Last Light -->
+        <div class="tab-content" id="lastlight">
+            <div class="block">
+                <video autoplay muted loop class="block-bg">
+                    <source src="./video/lastlight.mp4" type="video/mp4">
+                </video>
+                <div class="block-content">
+                    <h3>Metro Last Light</h3>
+                    <p>Война Красной линии и Рейха, тайны Д6 и последний Чёрный.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Exodus -->
+        <div class="tab-content" id="exodus">
+            <div class="block">
+                <video autoplay muted loop class="block-bg">
+                    <source src="./video/exodus.mp4" type="video/mp4">
+                </video>
+                <div class="block-content">
+                    <h3>Metro Exodus</h3>
+                    <p>Путешествие на поезде Аврора и поиск нового дома.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Books -->
+        <div class="tab-content" id="books">
+            <div class="block">
+                <img src="./img/library.jpg" class="block-bg">
+                <div class="block-content">
+                    <h3>Книги Metro</h3>
+                    <p>Metro 2033, Metro 2034, Metro 2035.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Monsters -->
+        <div class="tab-content" id="monsters">
+            <div class="block">
+                <img src="./gif/giphy.gif" class="block-bg">
+                <div class="block-content">
+                    <h3>Монстры</h3>
+                    <p>Носачи, Демоны, Библиотекари, Чёрные.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Weapons -->
+        <div class="tab-content" id="weapons">
+            <div class="block">
+                <img src="./img/weapons.jpg" class="block-bg">
+                <div class="block-content">
+                    <h3>Оружие</h3>
+                    <p>Автомат, дробовик, пневматика, метательные ножи.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== СКРИПТЫ ===== -->
+<script src="js/menu.js"></script>
+<script src="js/animation.js"></script>
+<script src="js/tabs.js"></script>
+
+</body>
+</html>
